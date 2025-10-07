@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-seif;
+}
+
+body {
+    background-color: #F2F2F2;
+}
+
+/* General Navigation Bar */
+.navbar {
+    display: flex;
+    background: white;
+    padding: 16px 32px;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 4px solid white;
+    margin-bottom: 16px;
+}
+
+.trade {
+    font-weight: bolder;
+    font-size: 24px;
+}
+
+.links a,
+.leading a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+
+.links {
+    display: flex;
+    gap: 24px;
+}
+
+
+
+.sign-up {
+    background: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 8px 16px;
+    font-weight: bold;
+}
+
+.sign-up-dark {
+    background: black;
+    color: white;
+    border-radius: 5px;
+    padding: 8px 16px;
+    font-weight: bold;
+}
+
+/* Style Changes */
+.type-1 {
+    justify-content: space-between;
+}
+
+.type-2 .links {
+    margin-left: auto;
+    margin-right: 40px;
+}
+
+.type-3 {
+    justify-content: space-between;
+}
+
+.type-3 .content {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.type-3 .links {
+    display: flex;
+    gap: 24px;
+}
+
+.type-3 .leading {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.type-4 {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+
+.type-4 .links {
+    display: flex;
+    margin-right: auto;
+    gap: 24px;
+}
+
+.type-4 .sign-up-dark {
+    margin-left: auto;
+}
+
+.type-4 .trade {
+    margin-right: 160px;
+}
